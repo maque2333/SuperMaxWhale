@@ -165,7 +165,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/maque2333/dsh-supermaxwhale-router",
-            "commit": "a7832b99fe6d58ac372d1cd38e22796502d2513f"
+            "commit": "46885418e22f1f34af44d8a19796852e82a6f065"
           },
           "engines": {
             "dsh": ">=0.2.1 <0.3.0"

@@ -1,0 +1,137 @@
+{
+  "format": 1,
+  "title": {
+    "en": "SuperMaxWhale",
+    "zh": "超级大肥鱼"
+  },
+  "description": {
+    "en": "Independent SuperMaxWhale UI plugins for DeepSeek Harness.",
+    "zh": "DeepSeek Harness 的 SuperMaxWhale 独立 UI 插件。"
+  },
+  "metadata": {
+    "categories": {
+      "ui": {
+        "title": {
+          "en": "UI Enhancements",
+          "zh": "界面增强"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "author": "maque2333",
+      "metadata": {
+        "category": "ui",
+        "keywords": [
+          "dsh",
+          "ui"
+        ],
+        "labels": []
+      },
+      "name": "dsh-ui-topbar-compact",
+      "title": {
+        "en": "Compact top bar",
+        "zh": "紧凑顶栏"
+      },
+      "description": {
+        "en": "Compacts the Session top bar into one line; independent of superagent.",
+        "zh": "把会话顶栏压成一行；不依赖 superagent。"
+      },
+      "homepage": "https://github.com/maque2333/dsh-ui-topbar-compact#readme",
+      "repository": {
+        "url": "https://github.com/maque2333/dsh-ui-topbar-compact"
+      },
+      "versions": [
+        {
+          "version": "0.4.1",
+          "publishTimestamp": 1796272215,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/maque2333/dsh-ui-topbar-compact",
+            "commit": "31525c2978f32644192d876614f5ed1eb6c39818"
+          },
+          "engines": {
+            "dsh": ">=0.2.1 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "author": "maque2333",
+      "metadata": {
+        "category": "ui",
+        "keywords": [
+          "dsh",
+          "ui"
+        ],
+        "labels": []
+      },
+      "name": "dsh-ui-split-pane",
+      "title": {
+        "en": "Split pane",
+        "zh": "同会话双栏"
+      },
+      "description": {
+        "en": "A read-only context pane beside the normal conversation; independent of superagent.",
+        "zh": "在正常对话旁提供只读上下文栏；不依赖 superagent。"
+      },
+      "homepage": "https://github.com/maque2333/dsh-ui-split-pane#readme",
+      "repository": {
+        "url": "https://github.com/maque2333/dsh-ui-split-pane"
+      },
+      "versions": [
+        {
+          "version": "0.1.2",
+          "publishTimestamp": 1796272215,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/maque2333/dsh-ui-split-pane",
+            "commit": "8a5f66cb4d9dad832072f4aa295ebce225d0d51a"
+          },
+          "engines": {
+            "dsh": ">=0.2.1 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "author": "maque2333",
+      "metadata": {
+        "category": "ui",
+        "keywords": [
+          "dsh",
+          "ui"
+        ],
+        "labels": []
+      },
+      "name": "dsh-ui-local-profile",
+      "title": {
+        "en": "Local profile",
+        "zh": "本机资料"
+      },
+      "description": {
+        "en": "Edits the local display name and avatar; independent of superagent.",
+        "zh": "编辑本机显示名称和头像；不依赖 superagent。"
+      },
+      "homepage": "https://github.com/maque2333/dsh-ui-local-profile#readme",
+      "repository": {
+        "url": "https://github.com/maque2333/dsh-ui-local-profile"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1796272215,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/maque2333/dsh-ui-local-profile",
+            "commit": "f73c6af0b98020335750daaac40ae63de8c6590f"
+          },
+          "engines": {
+            "dsh": ">=0.2.1 <0.3.0"
+          }
+        }
+      ]
+    }
+  ]
+}

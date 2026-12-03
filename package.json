@@ -38,11 +38,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/maque2333/supermaxwhale.git"
+    "url": "git+https://github.com/maque2333/SuperMaxWhale.git"
   },
-  "homepage": "https://github.com/maque2333/supermaxwhale#readme",
+  "homepage": "https://github.com/maque2333/SuperMaxWhale#readme",
   "bugs": {
-    "url": "https://github.com/maque2333/supermaxwhale/issues"
+    "url": "https://github.com/maque2333/SuperMaxWhale/issues"
   },
   "keywords": [
     "dsh",

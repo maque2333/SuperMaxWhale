@@ -8,7 +8,7 @@ DeepSeek Harness（DSH）的 SuperMaxWhale UI 插件。本仓库根目录就是 
 2. 粘贴本仓库地址：
 
    ```text
-   https://github.com/maque2333/supermaxwhale
+   https://github.com/maque2333/SuperMaxWhale
    ```
 
 3. 安装后启用；如提示需要重启 DSH，重启即可。
@@ -18,7 +18,7 @@ DeepSeek Harness（DSH）的 SuperMaxWhale UI 插件。本仓库根目录就是 
 
 ```bash
 dsh plugin --profile desktop add \
-  https://github.com/maque2333/supermaxwhale
+  https://github.com/maque2333/SuperMaxWhale
 ```
 
 ## Router 集成 bundle 的运行前提
@@ -42,7 +42,7 @@ dsh plugin --profile desktop add \
 在 **插件 → 发现 → 添加索引源** 中粘贴：
 
 ```text
-https://maque2333.github.io/supermaxwhale/index.json
+https://maque2333.github.io/SuperMaxWhale/index.json
 ```
 
 索引列出 3 个独立插件和 1 个 Router 集成 bundle。

@@ -154,9 +154,9 @@
         "en": "One installable bundle containing the Router, entry, sidebar, window and worker-plan UI plugins.",
         "zh": "一次安装 Router 模式、入口、侧栏、独立窗口和 Worker 计划看板。"
       },
-      "homepage": "https://github.com/maque2333/supermaxwhale#readme",
+      "homepage": "https://github.com/maque2333/SuperMaxWhale#readme",
       "repository": {
-        "url": "https://github.com/maque2333/supermaxwhale"
+        "url": "https://github.com/maque2333/SuperMaxWhale"
       },
       "versions": [
         {
@@ -164,8 +164,8 @@
           "publishTimestamp": 1796272774,
           "source": {
             "type": "git",
-            "url": "https://github.com/maque2333/supermaxwhale",
-            "commit": "46885418e22f1f34af44d8a19796852e82a6f065"
+            "url": "https://github.com/maque2333/SuperMaxWhale",
+            "commit": "4357313384cc9b0cf822464d1c5b1edd590d4af1"
           },
           "engines": {
             "dsh": ">=0.2.1 <0.3.0"

@@ -1,0 +1,55 @@
+{
+  "name": "dsh-supermaxwhale",
+  "version": "0.1.0",
+  "description": "SuperMaxWhale (超级大肥鱼) Router integration bundle for DSH: one installable bundle containing the Router, entry, sidebar, window and worker-plan UI plugins.",
+  "license": "MIT",
+  "author": "maque2333",
+  "type": "module",
+  "files": [
+    "cordis.patch.yml",
+    "node_modules",
+    "README.md",
+    "LICENSE",
+    "THIRD-PARTY-NOTICES.md",
+    "index.json"
+  ],
+  "dependencies": {
+    "dsh-ui-router-mode": "0.2.0",
+    "dsh-ui-superagent-entry": "1.2.0",
+    "dsh-ui-superagent-sidebar": "0.2.10",
+    "dsh-ui-superagent-window": "0.2.3",
+    "dsh-ui-worker-plans": "0.7.2"
+  },
+  "bundledDependencies": [
+    "dsh-ui-router-mode",
+    "dsh-ui-superagent-entry",
+    "dsh-ui-superagent-sidebar",
+    "dsh-ui-superagent-window",
+    "dsh-ui-worker-plans"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=22",
+    "dsh": ">=0.2.1 <0.3.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/maque2333/supermaxwhale.git"
+  },
+  "homepage": "https://github.com/maque2333/supermaxwhale#readme",
+  "bugs": {
+    "url": "https://github.com/maque2333/supermaxwhale/issues"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "ui",
+    "supermaxwhale",
+    "router"
+  ]
+}

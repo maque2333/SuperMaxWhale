@@ -1,4 +1,14 @@
-# SuperMaxWhale（超级大肥鱼）
+<p align="center">
+  <img src="assets/avatar.png" width="120" alt="金鱼娘头像">
+</p>
+
+<h1 align="center">超级大肥鱼 · SuperMaxWhale</h1>
+
+<p align="center">
+  <img src="assets/logo-light.svg" width="620" alt="超级大肥鱼 SuperMaxWhale">
+</p>
+
+<p align="center">DeepSeek Harness（DSH）的 SuperMaxWhale UI 插件</p>
 
 DeepSeek Harness（DSH）的 SuperMaxWhale UI 插件。本仓库根目录就是 **Router 集成 bundle**：一次安装 Router 模式、入口、侧栏、独立 Router 窗口和 Worker 计划看板（5 个 row，一个 bundle）。
 

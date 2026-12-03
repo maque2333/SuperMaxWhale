@@ -11,7 +11,8 @@
     "README.md",
     "LICENSE",
     "THIRD-PARTY-NOTICES.md",
-    "index.json"
+    "index.json",
+    "assets"
   ],
   "dependencies": {
     "dsh-ui-router-mode": "0.2.0",

@@ -132,6 +132,46 @@
           }
         }
       ]
+    },
+    {
+      "author": "maque2333",
+      "metadata": {
+        "category": "ui",
+        "keywords": [
+          "dsh",
+          "ui",
+          "supermaxwhale",
+          "router"
+        ],
+        "labels": []
+      },
+      "name": "dsh-supermaxwhale-router",
+      "title": {
+        "en": "Router integration bundle",
+        "zh": "Router 集成 bundle"
+      },
+      "description": {
+        "en": "One installable bundle containing the Router, entry, sidebar, window and worker-plan UI plugins.",
+        "zh": "一次安装 Router 模式、入口、侧栏、独立窗口和 Worker 计划看板。"
+      },
+      "homepage": "https://github.com/maque2333/dsh-supermaxwhale-router#readme",
+      "repository": {
+        "url": "https://github.com/maque2333/dsh-supermaxwhale-router"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1796272774,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/maque2333/dsh-supermaxwhale-router",
+            "commit": "a7832b99fe6d58ac372d1cd38e22796502d2513f"
+          },
+          "engines": {
+            "dsh": ">=0.2.1 <0.3.0"
+          }
+        }
+      ]
     }
   ]
 }

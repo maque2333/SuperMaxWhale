@@ -13,6 +13,7 @@ DeepSeek Harness（DSH）的 SuperMaxWhale UI 插件集合。每个插件都是�
 | 紧凑顶栏 | 会话顶栏压成一行，对话/轨迹药丸，标题可拖动 | <https://github.com/maque2333/dsh-ui-topbar-compact> |
 | 同会话双栏 | 左侧只读上下文，右侧官方对话 | <https://github.com/maque2333/dsh-ui-split-pane> |
 | 本机资料 | 侧栏底部显示本机自定义头像/名称 | <https://github.com/maque2333/dsh-ui-local-profile> |
+| Router 集成 bundle | Router 模式、入口、侧栏、独立窗口、Worker 计划看板（一个 bundle，5 个 row） | <https://github.com/maque2333/dsh-supermaxwhale-router> |
 
 也可以用插件索引一次添加全部：在 **插件 → 发现 → 添加索引源** 中粘贴：
 
@@ -24,9 +25,7 @@ https://maque2333.github.io/supermaxwhale/index.json
 
 ## 状态
 
-首发包含 3 个与 `dsh-superagent` 无关的独立插件。Router 集成插件
-（entry / sidebar / window / router-mode / worker-plans）需要先处理品牌素材与
-`dsh-superagent` 适配，随后补上。
+当前包含 3 个独立插件和 1 个 Router 集成 bundle。Router bundle 需要 profile 里已有可用的 `dsh-superagent`；独立窗口功能还需要本机 Electron 45.3.2 运行时。
 
 ## 兼容性
 
